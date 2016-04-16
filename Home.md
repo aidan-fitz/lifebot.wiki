@@ -3,7 +3,7 @@
 This is a page where we can refer to and from for information about depression, anxiety, eating disorders, and other teen health issues.
 
 > Bullying and Cyberbullying (https://www.dosomething.org/us/facts/11-facts-about-cyber-bullying)  
-* Nearly 43% of kids have been bullied online. 1 in 4 has had it happen more than once.
+    * Nearly 43% of kids have been bullied online. 1 in 4 has had it happen more than once.
 * 70% of students report seeing frequent bullying online. Filling up your friends' Facebook feeds with positive posts instead of negative ones can boost school-wide morale. Start a Facebook page for students to submit positive acts they see in school to promote a culture of positivity on and offline. Sign up for Positivity Page.
 * Over 80% of teens use a cell phone regularly, making it the most common medium for cyber bullying.
 * 68% of teens agree that cyber bullying is a serious problem.
