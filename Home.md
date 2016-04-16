@@ -9,5 +9,5 @@
 ###Eating Disorders (Source: https://www.dosomething.org/us/facts/11-facts-about-eating-disorders)
 
 
-This is our last minute can't find anything online research resource.
+This is our last minute, "I can't find anything online!" research resource.
 <http://www.teenhealthandwellness.com/static/hotlines>
